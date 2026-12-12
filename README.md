@@ -60,7 +60,7 @@ $env:PYTHONPATH = 'backend'
 | --- | --- |
 | `backend/app` | FastAPI、点餐解析、菜单筛选、营养估算、SQLite 操作和模型调用 |
 | `frontend/src`、`frontend/public` | React 和 TypeScript 界面、水彩插画 |
-| `data/menu-seed.db` | 源码包的干净菜单种子库，包含 15 家食堂和 1,004 条菜品记录 |
+| `data/menu-seed.db` | 源码包的干净菜单种子库，包含 15 家食堂和 1,019 条菜品记录 |
 | `tests`、`docs` | 回归测试、产品说明、v2 对比和课堂演示步骤 |
 
 ## 数据与升级
@@ -84,3 +84,4 @@ Mac 编译前端后也可以双击 `双击启动Mac.command`。数据目录首�
 如需课堂演示的两周虚构记录，另运行 `.venv-mac/bin/python scripts/create_showcase_account.py`。然后可点击“使用完整演示账号”：`清华体验官（演示）` / `demo2026`。脚本会拒绝覆盖同名账号。内置图片均为标注的 AI 示意图，非食堂实拍；原始本机数据库和个人照片未上传。
 
 本项目用于本机测试和课程展示，默认演示账号并非面向公网的账号安全方案。
+
